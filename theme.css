@@ -1,5 +1,13 @@
-body { background-color: #FFFFFF; }
-h1, h2, h3, a { color: #4B0082; }
-h1 { font-size: 32px; }
-ul { margin-top: 20px; margin-bottom: 20px; padding-left: 40px; }
-ul { margin-top: 40px; margin-bottom: 40px; padding-left: 60px; }
+body { margin: 0; padding: 0 16px 40px; font-family: Georgia, serif; background-color: #FFFFFF; color: #222222; line-height: 1.6; }
+h1 { color: #4B0082; font-size: 28px; padding: 16px 0 8px; border-bottom: 3px solid #E6E6FA; }
+h2 { color: #4B0082; font-size: 20px; margin-top: 28px; }
+a { color: #4B0082; }
+ul { padding-left: 24px; }
+li { margin-bottom: 6px; }
+p { margin: 12px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; margin-top: 12px; }
+th { background-color: #E6E6FA; color: #4B0082; text-align: left; padding: 8px; }
+td { border-bottom: 1px solid #E6E6FA; padding: 8px; }
+ul:first-of-type { display: flex; flex-wrap: wrap; gap: 10px 20px; list-style: none; background-color: #E6E6FA; padding: 12px 16px; margin: 0 -16px 16px; }
+ul:first-of-type a { font-weight: bold; text-decoration: none; }
+input[type="text"], input[type="password"] { width: 100%; max-width: 320px; box-sizing: border-box; padding: 8px; font-size: 16px; border: 1px solid #4B0082; border-radius: 4px; margin: 4px 0 12px; }
